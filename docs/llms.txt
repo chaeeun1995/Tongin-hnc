@@ -1,0 +1,28 @@
+# 주식회사 통인에이치앤씨 (TONGIN H&C)
+
+> 주식회사 통인에이치앤씨(TONGIN H&C)는 서울 서초구에 있는 토탈 홈케어 서비스 회사입니다. 입주청소, 탈취/살균(새집증후군), 사무실청소, 매트리스케어, 배관 세척·누수 탐지, 정리수납, 컨시어지(홈버틀러) 서비스와 아파트 커뮤니티센터 운영관리, 프리미엄 세탁세제 라벨루(Labellu)를 제공합니다.
+
+## 회사 정보
+- 상호: 주식회사 통인에이치앤씨
+- 대표자: 오경옥
+- 사업자등록번호: 557-87-00851
+- 주소: 서울특별시 서초구 마방로 48, 통인빌딩 5층
+- 대표전화: 02-3461-0123
+- 이메일: cs@tonginexp.com
+
+## 서비스
+- [입주청소](https://www.tonginhnc.com/services/move-in/cleaning/): 새로운 공간에 입주하기 전 침실·거실·주방·욕실·가전까지 청소하고, 새집의 공사 오염물질과 페인트 자국, 접착제까지 제거하는 맞춤형 홈케어 서비스입니다.
+- [탈취/살균(새집증후군)](https://www.tonginhnc.com/services/move-in/sick-house-care/): 물의 전기분해로 얻어지는 산화성 물질과 친환경 방법을 활용해 새집증후군과 각종 악취를 살균·탈취하는 서비스입니다.
+- [사무실청소](https://www.tonginhnc.com/services/move-in/office-cleaning/): 준공(인테리어) 청소, 사무실 정기청소와 바닥 코팅, 카페트 청소, 식음료 매장 청소까지 사업장 환경을 관리하는 서비스입니다.
+- [매트리스케어](https://www.tonginhnc.com/services/mattress-care/): 건식 케어, 고온고압 스팀 케어, 습식(물세탁) 케어, 통 살균건조 케어, 피톤치드 연무 케어로 매트리스의 진드기와 오염을 제거하는 서비스입니다.
+- [배관 세척 / 누수 탐지](https://www.tonginhnc.com/services/pipe-care/): 통인 X 청년배관 케어가 서울 및 수도권에서 배관 내시경 점검, 막힘 해결, 하수구 고압 세척, 누수 탐지, 악취 케어를 제공합니다.
+- [정리수납](https://www.tonginhnc.com/services/organizing/): 수납공간을 사용자에 맞게 재구성하고 물건을 사용자별·사용빈도별·종류별로 분류해 정리하는 서비스입니다. 주거 공간과 사무실·공장·창고 등 상업시설 모두 가능합니다.
+- [컨시어지 서비스](https://www.tonginhnc.com/services/concierge/): 청소·정리, 세탁·다림질 등 가사 업무, 식사 준비, 일상 생활 관리까지 호텔과 같은 편의와 청결을 제공하는 아파트 컨시어지(홈버틀러) 서비스입니다.
+- [커뮤니티센터 운영관리](https://www.tonginhnc.com/services/community-center/): 아파트 커뮤니티센터에 맞춤형 프로그램, 헬스케어·카페·조식 서비스, 웹·모바일 예약 관리를 제공하는 운영관리 서비스입니다.
+- [Labellu 라벨루](https://www.tonginhnc.com/labellu/): 물을 전기분해해 만든 이온화 알칼리 세탁수 기반의 프리미엄 세탁세제입니다.
+
+## 안내
+- [회사소개](https://www.tonginhnc.com/about/)
+- [오시는길](https://www.tonginhnc.com/about/location/)
+- [자주하는 질문](https://www.tonginhnc.com/faq/)
+- [서비스 신청](https://www.tonginhnc.com/contact/)
