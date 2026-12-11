@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>주식회사 통인에이치앤씨 소식</title>
+  <link>https://tongin-hnc.netlify.app/news/</link>
+  <description>주식회사 통인에이치앤씨의 공지사항, 이벤트·혜택, 서비스 소식</description>
+  <language>ko</language>
+  <atom:link href="https://tongin-hnc.netlify.app/rss.xml" rel="self" type="application/rss+xml"/>
+  <lastBuildDate>Fri, 11 Dec 2026 07:20:26 GMT</lastBuildDate>
+  <item>
+    <title>라이프스타일 플랫폼 LGE.COM 특별 혜택</title>
+    <link>https://tongin-hnc.netlify.app/news/lge-com-benefit/</link>
+    <guid isPermaLink="true">https://tongin-hnc.netlify.app/news/lge-com-benefit/</guid>
+    <category>이벤트·혜택</category>
+    <description>통인에이치앤씨 고객 전용 LGE.COM 특별 혜택 안내 (9.11~12.31)</description>
+    <pubDate>Mon, 14 Sep 2026 00:00:00 GMT</pubDate>
+  </item>
+</channel>
+</rss>
