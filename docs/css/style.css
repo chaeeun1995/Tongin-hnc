@@ -316,8 +316,16 @@ button,input,textarea,select{font:inherit;color:inherit}
 }
 
 /* ---------- 반응형 ---------- */
+/* 노트북 화면: 전화번호 글자만 숨기고 메뉴는 계속 보이게 */
 @media (max-width:1180px){
-  .gnb,.header-cta .header-tel{display:none}
+  .header-cta .header-tel{display:none}
+  .header-in{gap:12px}
+  .gnb>ul{gap:0}
+  .gnb>ul>li>a,.gnb>ul>li>button{padding:0 10px;font-size:15px}
+}
+/* 태블릿·휴대폰: ☰ 메뉴 버튼 */
+@media (max-width:1024px){
+  .gnb{display:none}
   .menu-btn{display:block}
   .header-cta{margin-left:auto}
   .menu-btn{margin-left:0}
