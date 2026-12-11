@@ -1,0 +1,18 @@
+# Pre-built static site (no framework, no package manager, no build step).
+# The deployable HTML/CSS/JS/images live in docs/ (originally laid out for GitHub Pages).
+[build]
+  publish = "docs"
+  command = ""
+
+# Every page links to assets and pages under the GitHub Pages project base path
+# "/Tongin-hnc/". On Netlify the site is served from the domain root, so map that
+# prefix onto the root instead of rewriting every HTML file.
+[[redirects]]
+  from = "/Tongin-hnc"
+  to = "/"
+  status = 200
+
+[[redirects]]
+  from = "/Tongin-hnc/*"
+  to = "/:splat"
+  status = 200
