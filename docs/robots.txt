@@ -1,2 +1,6 @@
 User-agent: *
+# 검토용: 사이트맵만 읽을 수 있고 페이지는 검색에 나오지 않음
+Allow: /sitemap.xml
 Disallow: /
+
+Sitemap: https://tongin-hnc.netlify.app/sitemap.xml
